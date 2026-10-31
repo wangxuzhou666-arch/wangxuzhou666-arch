@@ -11,4 +11,4 @@ I build and measure **agent harnesses**: the loop, tools, context and memory aro
 
 MS Systems Engineering @ Penn (2025–2027)
 
-Previously: AI Product Ops @ ByteDance (Summer 2026) · Quant @ China Galaxy Securities · IB @ CICC
+Previously: AI Product @ ByteDance (Summer 2026) · Quant @ China Galaxy Securities · IB @ CICC
