@@ -2,12 +2,14 @@
 
 I build and measure **agent harnesses**: the loop, tools, context and memory around an LLM that decide whether a capable model actually finishes the job.
 
-**Now:** building an open benchmark for coding-agent guardrails: how often tool-call guards block safe commands, miss dangerous ones, and fail open when they crash.
-
 **Selected work**
-- [colar-agents](https://github.com/wangxuzhou666-arch/colar-agents): my daily-driven multi-agent environment, with hooks-based observability and MCP integration
-- [Agent2B](https://github.com/wangxuzhou666-arch/Agent2B): a runnable reference for fixed workflows plus agent exploration under shared permissions
-- [golden-forge](https://github.com/wangxuzhou666-arch/golden-forge): golden sets and judge-variance checks for LLM evaluation
+- [Agent2B](https://github.com/wangxuzhou666-arch/Agent2B): a runnable reference for agents in enterprise software. Fixed workflows and agent exploration share one set of permissions, a person approves writes, and actions are audited. Ten design decision records explain the choices. It has not been evaluated on a real model yet.
+- [house-rules](https://github.com/wangxuzhou666-arch/house-rules): turns what a code reviewer keeps finding in my code into versioned rules for my coding agent. I tested whether a rule learned from one finding holds on a new case. In round 1 it passed 1 of 7.
+- [flightstrip](https://github.com/wangxuzhou666-arch/flightstrip): one strip per Claude Code session, showing what it is trying to do, how far it got, and whether it needs me.
+- [catalog-sync](https://github.com/wangxuzhou666-arch/catalog-sync): brings authorized data from an external service into your own platform: collect, clean, normalize and load. There is no LLM in it; it is data integration work.
+
+**Open source**
+- [OpenHands/software-agent-sdk#6451](https://github.com/OpenHands/software-agent-sdk/pull/6451), merged. The parser for models without native function calling stripped the indentation and final newline from multiline tool arguments, so files were written with the first line's indentation missing. The reviewer found two inputs where my first fix did worse than before, CRLF line endings and a space before the newline, and I fixed both before it merged.
 
 MS Systems Engineering @ Penn (2025–2027)
 
